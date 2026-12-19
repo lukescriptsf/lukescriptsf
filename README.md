@@ -4,7 +4,7 @@
                 7@&: ^JPP!!55#!~YB#7.             OS: macOS Golden Gate 27.3 (26C62) arm64
       ^:      !&@&.?&GJ5G##G&@@@@@@J:.            Host: MacBook Air (13-inch, M5, 2026)
     JP.       @@#?#@&#@&5&@@@@@@@@@@G!:           Kernel: Darwin 27.3.0
-  ^PP:      :#@&@@@@@@&#G&B#&@@@@@@@@&5^          Uptime: 11 hours, 38 mins
+  ^PP:      :#@&@@@@@@&#G&B#&@@@@@@@@&5^          Uptime: 12 hours, 8 mins
  ~J        Y@@@@&&@@@@@@#~Y@@@@@@@@@@@@@&Y.       Packages: 60 (brew), 2 (brew-cask)
 :G        .@@@PJ&@&&@@@&BP#@@@@@@@@@@@@@@??~      Shell: fish 4.9.3
 5:        .&@BG&@7J@@@!.  .:!J&@@@@@@@@@@~ ..     Display (Color LCD): 2940x1912 @ 2x in 14", 60 Hz [Built-in]
@@ -17,12 +17,16 @@
    Y@:            ?&B@@@@@@@@@@@@&G?~P@@B         Terminal Font: SFMonoTerminal-Regular (12pt)
    .?#5.       .Y&@@@@@@@@@@&####BGB@@@@Y         CPU: Apple M5 (4+6) @ 4.46 GHz
       !#G^    Y@@@@@@@@@@BP#&@@@@@@@@&!B^         GPU: Apple M5 (8) @ 1.58 GHz [Integrated]
-        B@@#Y5##&&&@@@@@#&@@@@@@@@@#!  ^          Memory: 12.77 GiB / 16.00 GiB (80%)
+        B@@#Y5##&&&@@@@@#&@@@@@@@@@#!  ^          Memory: 12.66 GiB / 16.00 GiB (79%)
         ^YG#@@@@@@@@@@@@@@@@@@@@#J:               Swap: 256.00 KiB / 1.00 GiB (0%)
-             .~#@@@@@@@@@&&BP?^                   Disk (/): 289.73 GiB / 460.38 GiB (63%) - apfs [Read-only]
-                                                  Battery (bq40z651): 74% (13 hours, 16 mins remaining) [Discharging]
+             .~#@@@@@@@@@&&BP?^                   Disk (/): 289.88 GiB / 460.38 GiB (63%) - apfs [Read-only]
+                                                  Battery (bq40z651): 70% (11 hours, 7 mins remaining) [Discharging]
                                                   Local IP (en0): 192.168.1.112/24
                                                   Locale: de_CH.UTF-8
+                                                  
+                                                  [40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+                                                  [100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+
 ```                                                  
                                                                         
                                                                           
