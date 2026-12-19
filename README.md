@@ -1,15 +1,9 @@
-<table>
-  <tr>
-    <td width="65%" valign="middle">
-      <img src="./fastfetch.png" alt="fastfetch" width="100%" />
-    </td>
-    <td width="35%" valign="middle">
-      <img src="https://github-stats-extended.vercel.app/api?username=lukescriptsf&custom_title=LUKESCRIPTS%20GITHUB%20STATS&show_icons=true&include_all_commits=true&theme=ayu-mirage" alt="GitHub Stats" width="100%" />
-      <br />
-      <img src="https://github-stats-extended.vercel.app/api/top-langs?username=lukescriptsf&langs_count=4&layout=compact&theme=ayu-mirage" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=lukescriptsf&custom_title=LUKESCRIPTS%20GITHUB%20STATS&show_icons=true&include_all_commits=true&theme=ayu-mirage" alt="GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs?username=lukescriptsf&langs_count=4&layout=compact&theme=ayu-mirage" alt="Top Languages" />
+</p>
+
+<br />
 
 <p align="center">
   <picture>
