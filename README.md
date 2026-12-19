@@ -1,9 +1,9 @@
 <table>
   <tr>
-    <td width="55%" valign="middle">
+    <td width="65%" valign="middle">
       <img src="./fastfetch.png" alt="fastfetch" width="100%" />
     </td>
-    <td width="45%" valign="middle">
+    <td width="35%" valign="middle">
       <img src="https://github-stats-extended.vercel.app/api?username=lukescriptsf&custom_title=LUKESCRIPTS%20GITHUB%20STATS&show_icons=true&include_all_commits=true&theme=ayu-mirage" alt="GitHub Stats" width="100%" />
       <br />
       <img src="https://github-stats-extended.vercel.app/api/top-langs?username=lukescriptsf&langs_count=4&layout=compact&theme=ayu-mirage" alt="Top Languages" width="100%" />
