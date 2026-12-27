@@ -1,5 +1,5 @@
 <p align="center">
-  <img height="185" src="https://github-stats-extended.vercel.app/api?username=lukescriptsf&custom_title=LUKESCRIPTS%20GITHUB%20STATS&show_icons=true&include_all_commits=true&count_private=true&theme=ayu-mirage" alt="GitHub Stats" />
+  <img height="185" src="https://github-stats-extended.vercel.app/api?username=lukescriptsf&rank_icon=github&show_icons=true&include_all_commits=true&theme=ayu-mirage" alt="GitHub Stats" />
   <img height="185" src="https://github-stats-extended.vercel.app/api/top-langs?username=lukescriptsf&langs_count=4&layout=donut&theme=ayu-mirage" alt="Top Languages" />
 </p>
 
